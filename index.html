@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>华夏铁卫工具箱 - 官方网站</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft Yahei",sans-serif;}
+:root{
+    --bg:#0f1413;
+    --card:#171f1e;
+    --text:#e8edec;
+    --muted:#a0a9a8;
+    --primary:#ff8822;
+    --primary-dark:#e67718;
+    --border:#273331;
+}
+body{background:var(--bg);color:var(--text);line-height:1.6;}
+.container{width:min(1100px,92%);margin:0 auto;}
+header{position:sticky;top:0;background:rgba(15,20,19,0.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);z-index:10;}
+.nav{height:64px;display:flex;align-items:center;justify-content:space-between;}
+.logo{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:bold;color:var(--text);text-decoration:none;}
+.logo span{color:var(--primary);}
+.nav-links a{color:var(--muted);text-decoration:none;margin-left:24px;transition:0.2s;}
+.nav-links a:hover{color:var(--primary);}
+.hero{padding:80px 0 60px;text-align:center;background:radial-gradient(circle at 50% 20%,#1b2b27,transparent 55%);}
+.hero h1{font-size:42px;margin-bottom:12px;}
+.hero p{color:var(--muted);font-size:18px;max-width:680px;margin:0 auto 28px;}
+.hero-buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+.btn{padding:11px 24px;border-radius:6px;text-decoration:none;font-weight:500;transition:0.2s;}
+.btn-primary{background:var(--primary);color:#000;}
+.btn-primary:hover{background:var(--primary-dark);}
+.btn-outline{border:1px solid var(--border);color:var(--text);}
+.btn-outline:hover{border-color:var(--primary);color:var(--primary);}
+.section{padding:50px 0;}
+.section-title{text-align:center;margin-bottom:36px;}
+.section-title h2{font-size:28px;margin-bottom:8px;}
+.section-title p{color:var(--muted);}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;}
+.feature-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:22px;transition:0.2s;}
+.feature-card:hover{border-color:var(--primary);transform:translateY(-3px);}
+.feature-card h3{color:var(--primary);margin-bottom:8px;}
+.download-box{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:30px;text-align:center;}
+.version-tag{display:inline-block;background:#243430;color:#9cd4c8;padding:4px 10px;border-radius:99px;font-size:13px;margin-bottom:12px;}
+.changelog{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:22px;margin-top:20px;}
+.changelog h3{margin-bottom:12px;color:var(--primary);}
+.changelog ul{padding-left:20px;color:var(--muted);}
+.legal{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:22px;margin-top:20px;color:var(--muted);font-size:14px;}
+footer{border-top:1px solid var(--border);padding:24px 0;text-align:center;color:var(--muted);font-size:14px;}
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav">
+        <a href="#" class="logo">
+            <span>🛡️</span>
+            华夏铁卫工具箱
+        </a>
+        <div class="nav-links">
+            <a href="#features">功能</a>
+            <a href="#download">下载</a>
+            <a href="#changelog">更新日志</a>
+            <a href="#legal">协议</a>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>华夏铁卫工具箱</h1>
+        <p>电脑辅助排查与清理工具，只检查、只提醒，不擅自结束进程、删除文件或修改系统设置。所有风险操作均由你确认后执行。</p>
+        <div class="hero-buttons">
+            <a href="#download" class="btn btn-primary">立即下载</a>
+            <a href="#features" class="btn btn-outline">查看功能</a>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="features">
+    <div class="container">
+        <div class="section-title">
+            <h2>产品功能</h2>
+            <p>边界清晰、行为透明，不充当杀毒软件</p>
+        </div>
+        <div class="features">
+            <div class="feature-card">
+                <h3>文件清理</h3>
+                <p>扫描临时文件、缓存等低风险项目；删除前展示详情，优先移入回收站，高风险目录默认不处理。</p>
+            </div>
+            <div class="feature-card">
+                <h3>异常窗口排查</h3>
+                <p>检测异常置顶、覆盖任务栏的窗口，记录程序路径、标题；结束进程需要用户主动确认。</p>
+            </div>
+            <div class="feature-card">
+                <h3>后台巡视</h3>
+                <p>按设定周期巡检，汇总发现项目，仅提醒，不会自动清理；提醒可以延后或关闭。</p>
+            </div>
+            <div class="feature-card">
+                <h3>启动项查看</h3>
+                <p>查看开机启动项、计划任务、系统服务，标注来源与风险提示；禁用操作二次确认并保留备份。</p>
+            </div>
+            <div class="feature-card">
+                <h3>系统异常记录</h3>
+                <p>读取系统日志，整理蓝屏、程序崩溃、意外关机等信息，生成诊断摘要，方便排查问题。</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="download">
+    <div class="container">
+        <div class="section-title">
+            <h2>下载</h2>
+            <p>建议在虚拟机先行测试，确认稳定后再正式使用</p>
+        </div>
+        <div class="download-box">
+            <div class="version-tag">当前版本：v1.0</div>
+            <h3>华夏铁卫工具箱 安装包</h3>
+            <p style="color:var(--muted);margin:10px 0 20px;">适用于 Windows 系统</p>
+            <a href="#" class="btn btn-primary">下载安装包</a>
+            <p style="margin-top:14px;font-size:13px;color:var(--muted);">SHA256：待填入 | 签名信息：PC Player Game</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="changelog">
+    <div class="container">
+        <div class="section-title">
+            <h2>更新日志</h2>
+        </div>
+        <div class="changelog">
+            <h3>v1.0 初始版本</h3>
+            <ul>
+                <li>文件清理模块，安全目录扫描，确认式删除</li>
+                <li>异常全屏窗口排查功能</li>
+                <li>后台巡视定时检测</li>
+                <li>启动项、计划任务、服务查看</li>
+                <li>系统异常日志读取与摘要导出</li>
+                <li>多语言切换（简体中文 / English）安装卸载程序</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="legal">
+    <div class="container">
+        <div class="section-title">
+            <h2>许可与隐私说明</h2>
+        </div>
+        <div class="legal">
+            <p><strong>许可协议简述：</strong>华夏铁卫工具箱为电脑辅助工具，不提供杀毒、实时防护、拦截功能。使用者自行承担操作风险。禁止逆向、篡改、恶意分发。</p>
+            <br>
+            <p><strong>隐私政策简述：</strong>程序仅读取完成功能必需的本地系统信息，不会主动上传、收集聊天、账号、支付等敏感个人数据。</p>
+            <br>
+            <p>完整协议随安装包内置，安装前请仔细阅读。</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>© 2026 华夏铁卫工具箱 · 仅供电脑辅助排查工具使用</p>
+    </div>
+</footer>
+<script>
+// 平滑滚动
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.onclick=e=>{
+        e.preventDefault();
+        const t=document.querySelector(a.getAttribute('href'));
+        if(t) t.scrollIntoView({behavior:'smooth'});
+    }
+})
+</script>
+</body>
+</html>
